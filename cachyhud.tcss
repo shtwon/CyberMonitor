@@ -1,0 +1,161 @@
+/* Main App Styling */
+Screen {
+    background: #000000;
+    color: #39FF14;
+    font-size: 14; /* Default nice readable size */
+}
+
+/* Base Container Styling */
+Vertical {
+    padding: 0;
+    margin: 0;
+}
+
+/* Header */
+#app-header {
+    height: 3;
+    content-align: center middle;
+    background: #111111;
+    color: #BC13FE;
+    text-style: bold;
+    border-bottom: heavy #BC13FE;
+    width: 100%;
+}
+
+/* Main Grid Layout */
+#main-container {
+    layout: grid;
+    grid-size: 3 1;
+    grid-columns: 1fr 1fr 1fr;
+    height: 1fr;
+    margin: 1;
+}
+
+/* Panels */
+CPUWidget, MemoryWidget, GPUWidget {
+    border: heavy #BC13FE;
+    padding: 1;
+    margin: 1;
+    height: 100%;
+    background: #0a0a0a;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    color: #BC13FE;
+    text-style: bold underline;
+    margin-bottom: 1;
+    width: 100%;
+}
+
+.sub-title {
+    text-align: center;
+    color: #8800cc;
+    margin-top: 1;
+    width: 100%;
+}
+
+/* CPU Specifics */
+.cpu-row {
+    height: 1;
+    margin-bottom: 0;
+}
+
+.cpu-label {
+    width: 8;
+    color: #39FF14;
+}
+
+.cpu-value {
+    width: 5;
+    text-align: right;
+    color: #BC13FE;
+}
+
+/* Memory & Clock */
+#clock {
+    text-align: center;
+    color: #39FF14;
+    text-style: bold;
+    margin: 1 0;
+    width: 100%;
+    border: solid #39FF14;
+}
+
+#ram-text {
+    text-align: center;
+    width: 100%;
+}
+
+.highlight-text {
+    color: #BC13FE;
+    text-style: bold;
+}
+
+/* GPU Specifics */
+.info-text {
+    text-align: center;
+    color: #00AA00;
+}
+.small {
+    text-style: dim;
+}
+.temp-digits {
+    text-align: center;
+    color: #FF3333;
+    margin: 1;
+    width: 100%;
+}
+.warning-text {
+    color: #FFA500;
+    text-align: center;
+}
+.error-text {
+    color: #FF0000;
+    text-align: center;
+    text-style: bold;
+    blink: true;
+}
+
+/* Progress Bars */
+ProgressBar {
+    height: 1;
+    width: 1fr;
+    margin: 0 1;
+}
+
+.cyber-bar > .bar--complete {
+    background: #39FF14;
+}
+.cyber-bar > .bar--bar {
+    background: #111111;
+}
+
+.huge-bar {
+    height: 3;
+    margin-bottom: 1;
+}
+
+/* Log Window */
+LogWidget {
+    height: 10;
+    dock: bottom;
+    border-top: double #39FF14;
+    background: #050505;
+    padding: 0 1;
+}
+
+.log-line {
+    color: #00AA00;
+}
+
+/* Footer Instructions */
+#footer-help {
+    dock: bottom;
+    height: 1;
+    background: #BC13FE;
+    color: #000000;
+    content-align: center middle;
+    text-style: bold;
+}
